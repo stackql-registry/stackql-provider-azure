@@ -1,8 +1,11 @@
 import {themes as prismThemes} from 'prism-react-renderer';
-import { createConfig } from './.shared-config/index.js';
+import { createConfig, withStructuredData } from './.shared-config/index.js';
 import { providerName, providerTitle } from './provider.js';
 
-const config = createConfig({
+// withStructuredData: JSON-LD via @stackql/docusaurus-plugin-structured-data
+// (the shared config README, "Structured data"). The landing page's front
+// matter carries softwareApplication: true (headerContent1.txt).
+const config = withStructuredData(createConfig({
   providerName,
   providerTitle,
   prismThemes,
@@ -14,7 +17,7 @@ const config = createConfig({
       faster: true,
     },
   },
-});
+}), { providerName, providerTitle });
 
 // No "Last updated on ..." stamps here: Docusaurus derives them from
 // git log --name-status over the whole repository, and this repo is a fork
@@ -27,6 +30,30 @@ const config = createConfig({
 config.projectName = 'stackql-provider-azure';
 config.presets[0][1].docs.editUrl =
   'https://github.com/stackql-registry/stackql-provider-azure/edit/stackql-provider/stackql_azure_provider/website/azure/';
+
+// Answer engine optimisation: llms.txt / llms-full.txt and Markdown
+// companion files for the docs, via @stackql/docusaurus-plugin-aeo. The
+// shared config does not wire it yet; the registration follows
+// stackql-deploy-rs.
+config.plugins = [
+  ...(config.plugins || []),
+  [
+    '@stackql/docusaurus-plugin-aeo',
+    {
+      llmsTxt: {
+        header: 'The StackQL azure provider: SQL access to the core Microsoft Azure Resource Manager and data plane APIs - query, provision and manage Azure resources.',
+        instanceSections: {
+          'docusaurus-plugin-content-docs@default': { title: 'Documentation', order: 1 },
+        },
+      },
+    },
+  ],
+  // The stackql-deploy template menu on resource pages, beside the Ask AI
+  // button at the right of the breadcrumb row (desktop only). It provides
+  // the breadcrumb row and renders the AEO plugin's Ask AI button in it, so
+  // it is listed after that plugin (the build fails otherwise).
+  '@stackql/docusaurus-plugin-stackql-deploy-template',
+];
 
 // Use the locally vendored registry-branded logos (STACKQL>> | REGISTRY)
 // instead of the shared config's hotlinked main-site wordmark -
