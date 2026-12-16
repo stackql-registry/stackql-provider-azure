@@ -11,8 +11,9 @@ keywords:
   - cloud inventory
 description: Query, deploy and manage Microsoft Azure resources using SQL
 custom_edit_url: null
-image: /img/providers/azure/stackql-azure-provider-featured-image.png
+image: /img/stackql-azure-provider-featured-image.png
 id: 'provider-intro'
+softwareApplication: true
 ---
 
 import CopyableCode from '@site/src/components/CopyableCode/CopyableCode';

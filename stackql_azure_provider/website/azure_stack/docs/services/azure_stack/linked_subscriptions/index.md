@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure_stack resources using SQL
+description: "Query, deploy and manage the linked_subscriptions resource in the azure_stack azure_stack service using SQL"
 custom_edit_url: null
 image: /img/stackql-azure_stack-provider-featured-image.png
 ---

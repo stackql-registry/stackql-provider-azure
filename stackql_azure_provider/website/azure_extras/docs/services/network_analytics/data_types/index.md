@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure_extras resources using SQL
+description: "Query, deploy and manage the data_types resource in the azure_extras network_analytics service using SQL"
 custom_edit_url: null
 image: /img/stackql-azure_extras-provider-featured-image.png
 ---
