@@ -15,6 +15,11 @@ const config = withStructuredData(createConfig({
     future: {
       v4: true,
       faster: true,
+      // Last-update dates per file (git log per page). Faster's default
+      // eager strategy reads the whole history in one `git log
+      // --name-status`, which on this repo exceeds Docusaurus's 20 MB buffer
+      // and fails the build ("maxBuffer exceeded") in a full-history clone.
+      experimental_vcs: 'default-v1',
     },
   },
 }), { providerName, providerTitle });
