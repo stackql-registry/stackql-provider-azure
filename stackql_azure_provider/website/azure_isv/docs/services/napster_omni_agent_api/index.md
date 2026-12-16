@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure_isv resources using SQL
+description: "Query, deploy and manage azure_isv napster_omni_agent_api resources using SQL"
 custom_edit_url: null
 image: /img/stackql-azure_isv-provider-featured-image.png
 ---

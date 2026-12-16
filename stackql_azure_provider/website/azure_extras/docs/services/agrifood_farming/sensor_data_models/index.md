@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure_extras resources using SQL
+description: "Query, deploy and manage the sensor_data_models resource in the azure_extras agrifood_farming service using SQL"
 custom_edit_url: null
 image: /img/stackql-azure_extras-provider-featured-image.png
 ---
