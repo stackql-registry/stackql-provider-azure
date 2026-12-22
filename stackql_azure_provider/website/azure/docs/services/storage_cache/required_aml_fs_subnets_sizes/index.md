@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure resources using SQL
+description: "Query, deploy and manage the required_aml_fs_subnets_sizes resource in the azure storage_cache service using SQL"
 custom_edit_url: null
 image: /img/stackql-azure-provider-featured-image.png
 ---

@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure_isv resources using SQL
+description: "Query, deploy and manage the exadb_vm_clusters resource in the azure_isv oracle_database service using SQL"
 custom_edit_url: null
 image: /img/stackql-azure_isv-provider-featured-image.png
 ---

@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure resources using SQL
+description: "Query, deploy and manage the impact_categories resource in the azure impact_reporting service using SQL"
 custom_edit_url: null
 image: /img/stackql-azure-provider-featured-image.png
 ---

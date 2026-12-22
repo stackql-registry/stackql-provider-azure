@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage azure resources using SQL
+description: "Query, deploy and manage the platform_workload_identity_role_set resource in the azure red_hat_openshift service using SQL"
 custom_edit_url: null
 image: /img/stackql-azure-provider-featured-image.png
 ---
