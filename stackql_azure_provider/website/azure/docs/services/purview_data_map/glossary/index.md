@@ -464,7 +464,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-glossary_id"><code>glossary_id</code></a>, <a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td><a href="#parameter-ignoreTermsAndCategories"><code>ignoreTermsAndCategories</code></a></td>
     <td>Update the given glossary.</td>
@@ -978,7 +978,7 @@ usage
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -991,7 +991,7 @@ usage
 Update the given glossary.
 
 ```sql
-UPDATE azure.purview_data_map.glossary
+REPLACE azure.purview_data_map.glossary
 SET 
 guid = '{{ guid }}',
 classifications = '{{ classifications }}',

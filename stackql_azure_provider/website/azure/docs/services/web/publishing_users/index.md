@@ -128,7 +128,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update_publishing_user"><CopyableCode code="update_publishing_user" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td></td>
     <td></td>
     <td>Updates publishing user. Description for Updates publishing user.</td>
@@ -183,7 +183,7 @@ FROM azure.web.publishing_users
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_publishing_user"
@@ -196,7 +196,7 @@ FROM azure.web.publishing_users
 Updates publishing user. Description for Updates publishing user.
 
 ```sql
-UPDATE azure.web.publishing_users
+REPLACE azure.web.publishing_users
 SET 
 properties = '{{ properties }}',
 kind = '{{ kind }}'

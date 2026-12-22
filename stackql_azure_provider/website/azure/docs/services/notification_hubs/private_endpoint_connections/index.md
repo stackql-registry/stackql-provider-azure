@@ -237,7 +237,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-namespace_name"><code>namespace_name</code></a>, <a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Approves or rejects Private Endpoint Connection. This is a public API that can be called directly by Notification Hubs users. Approves or rejects Private Endpoint Connection. This is a public API that can be called directly by Notification Hubs users.</td>
@@ -377,7 +377,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -390,7 +390,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Approves or rejects Private Endpoint Connection. This is a public API that can be called directly by Notification Hubs users. Approves or rejects Private Endpoint Connection. This is a public API that can be called directly by Notification Hubs users.
 
 ```sql
-UPDATE azure.notification_hubs.private_endpoint_connections
+REPLACE azure.notification_hubs.private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 

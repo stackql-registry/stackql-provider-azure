@@ -1014,7 +1014,7 @@ paths:
                 $ref: '#/components/schemas/BackupResourceConfigResource'
       x-stackql-resource: backup_resource_storage_configs
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     patch:
       operationId: BackupResourceStorageConfigs_patch
       description: Updates vault storage model type.

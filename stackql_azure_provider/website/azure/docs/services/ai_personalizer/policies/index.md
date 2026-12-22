@@ -52,7 +52,7 @@ The following methods are available for this resource:
 <tbody>
 <tr>
     <td><a href="#update_policy"><CopyableCode code="update_policy" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td></td>
     <td>Update Policy. Update the Learning Settings that the Personalizer service will use to train models.</td>
@@ -88,7 +88,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 </tbody>
 </table>
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_policy"
@@ -101,7 +101,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 Update Policy. Update the Learning Settings that the Personalizer service will use to train models.
 
 ```sql
-UPDATE azure.ai_personalizer.policies
+REPLACE azure.ai_personalizer.policies
 SET 
 -- No updatable properties
 WHERE 

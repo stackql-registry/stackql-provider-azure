@@ -304,14 +304,14 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update_by_workspace"><CopyableCode code="update_by_workspace" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-workspace_name"><code>workspace_name</code></a>, <a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Approve or reject a private endpoint connection.</td>
 </tr>
 <tr>
     <td><a href="#update_by_host_pool"><CopyableCode code="update_by_host_pool" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-host_pool_name"><code>host_pool_name</code></a>, <a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Approve or reject a private endpoint connection.</td>
@@ -492,7 +492,7 @@ AND initialSkip = '{{ initialSkip }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_by_workspace"
@@ -506,7 +506,7 @@ AND initialSkip = '{{ initialSkip }}'
 Approve or reject a private endpoint connection.
 
 ```sql
-UPDATE azure.desktop_virtualization.private_endpoint_connections
+REPLACE azure.desktop_virtualization.private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 
@@ -527,7 +527,7 @@ type;
 Approve or reject a private endpoint connection.
 
 ```sql
-UPDATE azure.desktop_virtualization.private_endpoint_connections
+REPLACE azure.desktop_virtualization.private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 

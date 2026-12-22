@@ -4679,7 +4679,7 @@ paths:
                 $ref: '#/components/schemas/PrivateEndpointConnectionWithSystemData'
       x-stackql-resource: private_endpoint_connections
       x-stackql-method: update_by_workspace
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   ? /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/providers/Microsoft.DesktopVirtualization/hostPools/{host_pool_name}/privateEndpointConnections/{private_endpoint_connection_name}?api-version=2024-04-03
   : get:
       operationId: PrivateEndpointConnections_get_by_host_pool
@@ -4805,7 +4805,7 @@ paths:
                 $ref: '#/components/schemas/PrivateEndpointConnectionWithSystemData'
       x-stackql-resource: private_endpoint_connections
       x-stackql-method: update_by_host_pool
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   ? /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/providers/Microsoft.DesktopVirtualization/workspaces/{workspace_name}/privateLinkResources?api-version=2024-04-03
   : get:
       operationId: PrivateLinkResources_list_by_workspace

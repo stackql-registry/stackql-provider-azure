@@ -83,7 +83,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update_synonyms"><CopyableCode code="update_synonyms" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-project_name"><code>project_name</code></a>, <a href="#parameter-endpoint"><code>endpoint</code></a>, <a href="#parameter-value"><code>value</code></a></td>
     <td></td>
     <td>Updates all the synonyms of a project.</td>
@@ -159,7 +159,7 @@ AND maxpagesize = '{{ maxpagesize }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_synonyms"
@@ -172,7 +172,7 @@ AND maxpagesize = '{{ maxpagesize }}'
 Updates all the synonyms of a project.
 
 ```sql
-UPDATE azure.ai_language.synonyms
+REPLACE azure.ai_language.synonyms
 SET 
 value = '{{ value }}',
 nextLink = '{{ nextLink }}'

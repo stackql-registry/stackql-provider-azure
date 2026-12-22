@@ -11829,7 +11829,7 @@ paths:
                 $ref: '#/components/schemas/Settings'
       x-stackql-resource: product_settings
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: ProductSettings_delete
       description: Delete setting of the product.

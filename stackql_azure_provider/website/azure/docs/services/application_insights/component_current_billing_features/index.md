@@ -88,7 +88,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-resource_name"><code>resource_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Update current billing features for an Application Insights component.</td>
@@ -153,7 +153,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -166,7 +166,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Update current billing features for an Application Insights component.
 
 ```sql
-UPDATE azure.application_insights.component_current_billing_features
+REPLACE azure.application_insights.component_current_billing_features
 SET 
 DataVolumeCap = '{{ DataVolumeCap }}',
 CurrentBillingFeatures = '{{ CurrentBillingFeatures }}'

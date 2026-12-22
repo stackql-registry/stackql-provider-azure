@@ -180,7 +180,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-application_gateway_name"><code>application_gateway_name</code></a>, <a href="#parameter-connection_name"><code>connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Updates the specified private endpoint connection on application gateway.</td>
@@ -286,7 +286,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -299,7 +299,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Updates the specified private endpoint connection on application gateway.
 
 ```sql
-UPDATE azure.network.application_gateway_private_endpoint_connections
+REPLACE azure.network.application_gateway_private_endpoint_connections
 SET 
 id = '{{ id }}',
 name = '{{ name }}',

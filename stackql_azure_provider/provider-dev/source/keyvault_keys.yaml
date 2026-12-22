@@ -813,7 +813,7 @@ paths:
                 $ref: '#/components/schemas/KeyRotationPolicy'
       x-stackql-resource: key_rotation_policies
       x-stackql-method: update_key_rotation_policy
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /rng?api-version=2026-01-01-preview:
     post:
       operationId: _KeyVaultClient_get_random_bytes

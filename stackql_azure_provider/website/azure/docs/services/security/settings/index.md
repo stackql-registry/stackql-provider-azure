@@ -160,7 +160,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-setting_name"><code>setting_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a>, <a href="#parameter-kind"><code>kind</code></a></td>
     <td></td>
     <td>updating settings about different configurations in Microsoft Defender for Cloud.</td>
@@ -241,7 +241,7 @@ WHERE subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -254,7 +254,7 @@ WHERE subscription_id = '{{ subscription_id }}' -- required
 updating settings about different configurations in Microsoft Defender for Cloud.
 
 ```sql
-UPDATE azure.security.settings
+REPLACE azure.security.settings
 SET 
 properties = '{{ properties }}',
 kind = '{{ kind }}'

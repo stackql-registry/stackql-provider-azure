@@ -3016,7 +3016,7 @@ paths:
           description: Success
       x-stackql-resource: backup_resource_encryption_configs
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   ? /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/providers/Microsoft.RecoveryServices/vaults/{vault_name}/backupstorageconfig/vaultstorageconfig?api-version=2026-01-31-preview
   : get:
       operationId: BackupResourceStorageConfigsNonCRR_get
@@ -3100,7 +3100,7 @@ paths:
                 $ref: '#/components/schemas/BackupResourceConfigResource'
       x-stackql-resource: backup_resource_storage_configs_non_crr
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     patch:
       operationId: BackupResourceStorageConfigsNonCRR_patch
       description: Updates vault storage model type.

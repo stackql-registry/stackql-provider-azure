@@ -59,21 +59,21 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update_glossary_category"><CopyableCode code="update_glossary_category" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-category_guid"><code>category_guid</code></a>, <a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td></td>
     <td>Update the given glossary category by its GUID.</td>
 </tr>
 <tr>
     <td><a href="#update_glossary_term"><CopyableCode code="update_glossary_term" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-term_guid"><code>term_guid</code></a>, <a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td><a href="#parameter-includeTermHierarchy"><code>includeTermHierarchy</code></a></td>
     <td>Update the given glossary term by its GUID.</td>
 </tr>
 <tr>
     <td><a href="#update_glossary"><CopyableCode code="update_glossary" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-glossary_guid"><code>glossary_guid</code></a>, <a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td></td>
     <td>Update the given glossary.</td>
@@ -391,7 +391,7 @@ SELECT
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_glossary_category"
@@ -406,7 +406,7 @@ SELECT
 Update the given glossary category by its GUID.
 
 ```sql
-UPDATE azure.purview_catalog.glossary
+REPLACE azure.purview_catalog.glossary
 SET 
 -- No updatable properties
 WHERE 
@@ -419,7 +419,7 @@ AND endpoint = '{{ endpoint }}' --required;
 Update the given glossary term by its GUID.
 
 ```sql
-UPDATE azure.purview_catalog.glossary
+REPLACE azure.purview_catalog.glossary
 SET 
 -- No updatable properties
 WHERE 
@@ -433,7 +433,7 @@ AND includeTermHierarchy = {{ includeTermHierarchy}};
 Update the given glossary.
 
 ```sql
-UPDATE azure.purview_catalog.glossary
+REPLACE azure.purview_catalog.glossary
 SET 
 -- No updatable properties
 WHERE 

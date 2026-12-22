@@ -22956,7 +22956,7 @@ paths:
                 $ref: '#/components/schemas/VirtualMachineScaleSetVM'
       x-stackql-resource: virtual_machine_scale_set_vms
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: VirtualMachineScaleSetVMs_begin_delete
       description: Deletes a virtual machine from a VM scale set.

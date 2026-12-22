@@ -2724,7 +2724,7 @@ paths:
                 $ref: '#/components/schemas/EntityMutationResult'
       x-stackql-resource: entity
       x-stackql-method: update_by_unique_attribute
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: Entity_delete_by_unique_attribute
       description: 'Delete an entity identified by its type and unique attributes. In addition to the typeName path
@@ -5068,7 +5068,7 @@ paths:
                 $ref: '#/components/schemas/AtlasGlossary'
       x-stackql-resource: glossary
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /atlas/v2/glossary/{glossary_id}/partial?api-version=2023-09-01:
     put:
       operationId: Glossary_partial_update
@@ -5393,7 +5393,7 @@ paths:
                 $ref: '#/components/schemas/AtlasRelationship'
       x-stackql-resource: relationship
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /atlas/v2/types/typedefs?api-version=2023-09-01:
     get:
       operationId: TypeDefinition_get

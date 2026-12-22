@@ -93,7 +93,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update_key_rotation_policy"><CopyableCode code="update_key_rotation_policy" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-key_name"><code>key_name</code></a>, <a href="#parameter-vault_name"><code>vault_name</code></a></td>
     <td></td>
     <td>Updates the rotation policy for a key. Set specified members in the key policy. Leave others as undefined. This operation requires the keys/update permission.</td>
@@ -153,7 +153,7 @@ AND vault_name = '{{ vault_name }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_key_rotation_policy"
@@ -166,7 +166,7 @@ AND vault_name = '{{ vault_name }}' -- required
 Updates the rotation policy for a key. Set specified members in the key policy. Leave others as undefined. This operation requires the keys/update permission.
 
 ```sql
-UPDATE azure.key_vault_keys.key_rotation_policies
+REPLACE azure.key_vault_keys.key_rotation_policies
 SET 
 lifetimeActions = '{{ lifetimeActions }}',
 attributes = '{{ attributes }}'

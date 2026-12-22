@@ -44579,7 +44579,7 @@ paths:
                 $ref: '#/components/schemas/User'
       x-stackql-resource: publishing_users
       x-stackql-method: update_publishing_user
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /providers/Microsoft.Web/sourcecontrols/{source_control_type}?api-version=2025-05-01:
     get:
       operationId: _WebSiteManagementClient_get_source_control
@@ -44634,7 +44634,7 @@ paths:
                 $ref: '#/components/schemas/SourceControl'
       x-stackql-resource: source_controls
       x-stackql-method: update_source_control
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/validateMoveResources?api-version=2025-05-01:
     post:
       operationId: _WebSiteManagementClient_validate_move

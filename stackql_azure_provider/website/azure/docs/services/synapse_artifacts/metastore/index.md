@@ -83,7 +83,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-id"><code>id</code></a>, <a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td></td>
     <td>Update files in Syms.</td>
@@ -155,7 +155,7 @@ AND endpoint = '{{ endpoint }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -168,7 +168,7 @@ AND endpoint = '{{ endpoint }}' -- required
 Update files in Syms.
 
 ```sql
-UPDATE azure.synapse_artifacts.metastore
+REPLACE azure.synapse_artifacts.metastore
 SET 
 -- No updatable properties
 WHERE 

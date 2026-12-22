@@ -1686,7 +1686,7 @@ paths:
                 $ref: '#/components/schemas/PrivateEndpointConnection'
       x-stackql-resource: private_endpoint_connections
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: PrivateEndpointConnections_delete
       description: 'Disconnects the private endpoint connection and deletes it from the search service. Returns

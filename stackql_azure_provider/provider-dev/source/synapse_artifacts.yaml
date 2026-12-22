@@ -4910,7 +4910,7 @@ paths:
                 $ref: '#/components/schemas/MetastoreUpdationResponse'
       x-stackql-resource: metastore
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /metastore/databases/{id}?api-version=2021-07-01-preview:
     delete:
       operationId: Metastore_delete

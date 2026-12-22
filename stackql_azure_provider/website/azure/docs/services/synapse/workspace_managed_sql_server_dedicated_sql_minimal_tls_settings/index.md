@@ -150,7 +150,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-workspace_name"><code>workspace_name</code></a>, <a href="#parameter-dedicated_sq_lminimal_tls_settings_name"><code>dedicated_sq_lminimal_tls_settings_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Update server's tls settings. Update workspace managed sql server's minimal tls settings.</td>
@@ -243,7 +243,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -256,7 +256,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Update server's tls settings. Update workspace managed sql server's minimal tls settings.
 
 ```sql
-UPDATE azure.synapse.workspace_managed_sql_server_dedicated_sql_minimal_tls_settings
+REPLACE azure.synapse.workspace_managed_sql_server_dedicated_sql_minimal_tls_settings
 SET 
 properties = '{{ properties }}'
 WHERE 

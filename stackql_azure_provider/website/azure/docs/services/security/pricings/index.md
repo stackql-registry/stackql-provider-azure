@@ -250,7 +250,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-scope_id"><code>scope_id</code></a>, <a href="#parameter-pricing_name"><code>pricing_name</code></a></td>
     <td></td>
     <td>Updates a provided Microsoft Defender for Cloud pricing configuration in the scope. Valid scopes are: subscription id or a specific resource id (Supported resources are: 'VirtualMachines, VMSS and ARC Machines' and only for plan='VirtualMachines' and subPlan='P1').</td>
@@ -362,7 +362,7 @@ AND $filter = '{{ $filter }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -375,7 +375,7 @@ AND $filter = '{{ $filter }}'
 Updates a provided Microsoft Defender for Cloud pricing configuration in the scope. Valid scopes are: subscription id or a specific resource id (Supported resources are: 'VirtualMachines, VMSS and ARC Machines' and only for plan='VirtualMachines' and subPlan='P1').
 
 ```sql
-UPDATE azure.security.pricings
+REPLACE azure.security.pricings
 SET 
 properties = '{{ properties }}'
 WHERE 

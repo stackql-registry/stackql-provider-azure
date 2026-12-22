@@ -297,7 +297,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-resource_name"><code>resource_name</code></a>, <a href="#parameter-export_id"><code>export_id</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Update the Continuous Export configuration for this export id.</td>
@@ -545,7 +545,7 @@ SubscriptionId
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -558,7 +558,7 @@ SubscriptionId
 Update the Continuous Export configuration for this export id.
 
 ```sql
-UPDATE azure.application_insights.export_configurations
+REPLACE azure.application_insights.export_configurations
 SET 
 RecordTypes = '{{ RecordTypes }}',
 DestinationType = '{{ DestinationType }}',

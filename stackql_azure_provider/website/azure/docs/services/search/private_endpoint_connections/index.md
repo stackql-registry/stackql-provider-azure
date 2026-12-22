@@ -180,7 +180,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-search_service_name"><code>search_service_name</code></a>, <a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Updates a private endpoint connection to the search service in the given resource group.</td>
@@ -286,7 +286,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -299,7 +299,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Updates a private endpoint connection to the search service in the given resource group.
 
 ```sql
-UPDATE azure.search.private_endpoint_connections
+REPLACE azure.search.private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 

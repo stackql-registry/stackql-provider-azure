@@ -180,7 +180,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-parent_type"><code>parent_type</code></a>, <a href="#parameter-parent_name"><code>parent_name</code></a>, <a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Update a specific private endpoint connection. Update a specific private endpoint connection under a topic, domain or partner namespace.</td>
@@ -305,7 +305,7 @@ AND $top = '{{ $top }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -318,7 +318,7 @@ AND $top = '{{ $top }}'
 Update a specific private endpoint connection. Update a specific private endpoint connection under a topic, domain or partner namespace.
 
 ```sql
-UPDATE azure.event_grid.private_endpoint_connections
+REPLACE azure.event_grid.private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 

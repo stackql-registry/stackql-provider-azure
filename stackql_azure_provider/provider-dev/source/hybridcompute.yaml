@@ -5400,7 +5400,7 @@ paths:
                 $ref: '#/components/schemas/Settings'
       x-stackql-resource: settings
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     patch:
       operationId: Settings_patch
       description: Update the base Settings of the target resource.
