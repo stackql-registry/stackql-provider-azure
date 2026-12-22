@@ -128,7 +128,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-vault_name"><code>vault_name</code></a>, <a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Updates vault storage model type.</td>
@@ -208,7 +208,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -221,7 +221,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Updates vault storage model type.
 
 ```sql
-UPDATE azure.recovery_services_backup_passive_stamp.backup_resource_storage_configs
+REPLACE azure.recovery_services_backup_passive_stamp.backup_resource_storage_configs
 SET 
 location = '{{ location }}',
 tags = '{{ tags }}',

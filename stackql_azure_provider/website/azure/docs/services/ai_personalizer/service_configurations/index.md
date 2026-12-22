@@ -52,7 +52,7 @@ The following methods are available for this resource:
 <tbody>
 <tr>
     <td><a href="#update_service_configuration"><CopyableCode code="update_service_configuration" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td></td>
     <td>Update Service Configuration. Update the Personalizer service configuration.</td>
@@ -88,7 +88,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 </tbody>
 </table>
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_service_configuration"
@@ -101,7 +101,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 Update Service Configuration. Update the Personalizer service configuration.
 
 ```sql
-UPDATE azure.ai_personalizer.service_configurations
+REPLACE azure.ai_personalizer.service_configurations
 SET 
 -- No updatable properties
 WHERE 

@@ -568,7 +568,7 @@ paths:
           description: Success
       x-stackql-resource: synonyms
       x-stackql-method: update_synonyms
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /authoring/query-knowledgebases/projects/{project_name}/sources?api-version=2025-05-15-preview:
     get:
       operationId: _QuestionAnsweringAuthoringClient_list_sources

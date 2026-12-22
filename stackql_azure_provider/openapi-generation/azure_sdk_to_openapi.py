@@ -1275,8 +1275,13 @@ def infer_verb(method_name: str, http_method: str, resource: str = "") -> str:
         return "INSERT"
     if n.startswith("create") and http_method in ("put", "post"):
         return "INSERT"
-    if n.startswith("update") and http_method in ("patch", "put"):
+    # RULE (fleet, 2026-12-22): a property update over PATCH is UPDATE, over
+    # PUT it is REPLACE. Lifecycle/action methods never reach here (they are
+    # EXEC above or below).
+    if n.startswith("update") and http_method == "patch":
         return "UPDATE"
+    if n.startswith("update") and http_method == "put":
+        return "REPLACE"
     if n.startswith("replace") and http_method == "put":
         return "REPLACE"
     if n.startswith("set_") and http_method == "put":

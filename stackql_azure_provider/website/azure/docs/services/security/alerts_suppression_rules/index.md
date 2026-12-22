@@ -210,7 +210,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-alerts_suppression_rule_name"><code>alerts_suppression_rule_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Update existing rule or create new rule if it doesn't exist.</td>
@@ -314,7 +314,7 @@ AND AlertType = '{{ AlertType }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -327,7 +327,7 @@ AND AlertType = '{{ AlertType }}'
 Update existing rule or create new rule if it doesn't exist.
 
 ```sql
-UPDATE azure.security.alerts_suppression_rules
+REPLACE azure.security.alerts_suppression_rules
 SET 
 properties = '{{ properties }}'
 WHERE 

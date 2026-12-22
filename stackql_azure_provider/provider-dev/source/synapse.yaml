@@ -14945,7 +14945,7 @@ paths:
                 $ref: '#/components/schemas/DedicatedSQLminimalTlsSettings'
       x-stackql-resource: workspace_managed_sql_server_dedicated_sql_minimal_tls_settings
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   ? /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/providers/Microsoft.Synapse/workspaces/{workspace_name}/dedicatedSQLminimalTlsSettings?api-version=2021-06-01
   : get:
       operationId: WorkspaceManagedSqlServerDedicatedSQLMinimalTlsSettings_list

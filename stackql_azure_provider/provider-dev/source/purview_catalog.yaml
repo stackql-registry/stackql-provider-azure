@@ -1355,7 +1355,7 @@ paths:
           description: Success
       x-stackql-resource: glossary
       x-stackql-method: update_glossary_category
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: Glossary_delete_glossary_category
       description: Delete a glossary category.
@@ -1423,7 +1423,7 @@ paths:
           description: Success
       x-stackql-resource: glossary
       x-stackql-method: update_glossary_term
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: Glossary_delete_glossary_term
       description: Delete a glossary term.
@@ -1576,7 +1576,7 @@ paths:
           description: Success
       x-stackql-resource: glossary
       x-stackql-method: update_glossary
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: Glossary_delete_glossary
       description: Delete a glossary.
@@ -2044,7 +2044,7 @@ paths:
           description: Success
       x-stackql-resource: relationship
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /atlas/v2/types/typedefs/headers:
     get:
       operationId: Types_list_type_definition_headers

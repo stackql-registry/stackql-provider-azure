@@ -216,7 +216,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update_by_unique_attribute"><CopyableCode code="update_by_unique_attribute" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-type_name"><code>type_name</code></a>, <a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td><a href="#parameter-attr:qualifiedName"><code>attr:qualifiedName</code></a></td>
     <td>Update entity partially - Allow a subset of attributes to be updated on an entity which is identified by its type and unique attribute eg: Referenceable.qualifiedName. Null updates are not possible. In addition to the typeName path parameter, attribute key-value pair(s) can be provided in the following format: attr:=. NOTE: The attrName and attrValue should be unique across entities, eg. qualifiedName. The REST request would look something like this: PUT /v2/entity/uniqueAttribute/type/aType?attr:aTypeAttribute=someValue.</td>
@@ -705,12 +705,13 @@ partialUpdatedEntities
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_by_unique_attribute"
     values={[
-        { label: 'update_by_unique_attribute', value: 'update_by_unique_attribute' }
+        { label: 'update_by_unique_attribute', value: 'update_by_unique_attribute' },
+        { label: 'create_or_update', value: 'create_or_update' }
     ]}
 >
 <TabItem value="update_by_unique_attribute">
@@ -718,7 +719,7 @@ partialUpdatedEntities
 Update entity partially - Allow a subset of attributes to be updated on an entity which is identified by its type and unique attribute eg: Referenceable.qualifiedName. Null updates are not possible. In addition to the typeName path parameter, attribute key-value pair(s) can be provided in the following format: attr:=. NOTE: The attrName and attrValue should be unique across entities, eg. qualifiedName. The REST request would look something like this: PUT /v2/entity/uniqueAttribute/type/aType?attr:aTypeAttribute=someValue.
 
 ```sql
-UPDATE azure.purview_data_map.entity
+REPLACE azure.purview_data_map.entity
 SET 
 referredEntities = '{{ referredEntities }}',
 entity = '{{ entity }}'
@@ -732,17 +733,6 @@ mutatedEntities,
 partialUpdatedEntities;
 ```
 </TabItem>
-</Tabs>
-
-
-## `REPLACE` examples
-
-<Tabs
-    defaultValue="create_or_update"
-    values={[
-        { label: 'create_or_update', value: 'create_or_update' }
-    ]}
->
 <TabItem value="create_or_update">
 
 Create or update an entity. Existing entity is matched using its unique guid if supplied or by its unique attributes eg: qualifiedName. Map and array of collections are not well supported. E.g., array&gt;, array&gt;. For each contact type, the maximum number of contacts is 20.

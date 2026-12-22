@@ -180,7 +180,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-server_name"><code>server_name</code></a>, <a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Approves or rejects a private endpoint connection.</td>
@@ -286,7 +286,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -299,7 +299,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Approves or rejects a private endpoint connection.
 
 ```sql
-UPDATE azure.postgresql_flexible_servers.private_endpoint_connections
+REPLACE azure.postgresql_flexible_servers.private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 

@@ -440,7 +440,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-vm_scale_set_name"><code>vm_scale_set_name</code></a>, <a href="#parameter-instance_id"><code>instance_id</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a>, <a href="#parameter-location"><code>location</code></a></td>
     <td></td>
     <td>Updates a virtual machine of a VM scale set.</td>
@@ -735,7 +735,7 @@ AND $expand = '{{ $expand }}'
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -748,7 +748,7 @@ AND $expand = '{{ $expand }}'
 Updates a virtual machine of a VM scale set.
 
 ```sql
-UPDATE azure.compute.virtual_machine_scale_set_vms
+REPLACE azure.compute.virtual_machine_scale_set_vms
 SET 
 tags = '{{ tags }}',
 location = '{{ location }}',

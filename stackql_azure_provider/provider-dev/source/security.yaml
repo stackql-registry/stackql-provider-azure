@@ -9708,7 +9708,7 @@ paths:
                 $ref: '#/components/schemas/AlertsSuppressionRule'
       x-stackql-resource: alerts_suppression_rules
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: AlertsSuppressionRules_delete
       description: Delete dismiss alert rule for this subscription.
@@ -14233,7 +14233,7 @@ paths:
                 $ref: '#/components/schemas/Pricing'
       x-stackql-resource: pricings
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: Pricings_delete
       description: 'Deletes a provided Microsoft Defender for Cloud pricing configuration in a specific resource.
@@ -16391,7 +16391,7 @@ paths:
                 $ref: '#/components/schemas/Setting'
       x-stackql-resource: settings
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /subscriptions/{subscription_id}/providers/Microsoft.Security/settings?api-version=2022-05-01:
     get:
       operationId: Settings_list

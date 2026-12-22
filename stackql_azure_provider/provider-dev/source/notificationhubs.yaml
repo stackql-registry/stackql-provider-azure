@@ -2843,7 +2843,7 @@ paths:
                 $ref: '#/components/schemas/PrivateEndpointConnectionResource'
       x-stackql-resource: private_endpoint_connections
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: PrivateEndpointConnections_begin_delete
       description: Deletes the Private Endpoint Connection. This is a public API that can be called directly by

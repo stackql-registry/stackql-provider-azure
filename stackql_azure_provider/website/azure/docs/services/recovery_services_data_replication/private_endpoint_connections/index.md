@@ -170,7 +170,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-vault_name"><code>vault_name</code></a>, <a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Updated the private endpoint connection status (Approval/Rejected). This gets invoked by resource admin.</td>
@@ -274,7 +274,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -287,7 +287,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Updated the private endpoint connection status (Approval/Rejected). This gets invoked by resource admin.
 
 ```sql
-UPDATE azure.recovery_services_data_replication.private_endpoint_connections
+REPLACE azure.recovery_services_data_replication.private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 

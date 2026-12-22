@@ -95,7 +95,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-endpoint"><code>endpoint</code></a></td>
     <td></td>
     <td>Update an existing relationship between entities.</td>
@@ -316,7 +316,7 @@ version
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -329,7 +329,7 @@ version
 Update an existing relationship between entities.
 
 ```sql
-UPDATE azure.purview_data_map.relationship
+REPLACE azure.purview_data_map.relationship
 SET 
 attributes = '{{ attributes }}',
 typeName = '{{ typeName }}',

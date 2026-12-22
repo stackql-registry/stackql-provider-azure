@@ -7802,7 +7802,7 @@ paths:
                 $ref: '#/components/schemas/PrivateEndpointConnection'
       x-stackql-resource: private_endpoint_connection_operations
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: PrivateEndpointConnectionOperations_delete
       description: Delete a PrivateEndpointConnection.

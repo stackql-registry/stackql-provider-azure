@@ -2382,7 +2382,7 @@ paths:
                 $ref: '#/components/schemas/ApplicationInsightsComponentBillingFeatures'
       x-stackql-resource: component_current_billing_features
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   ? /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/providers/Microsoft.Insights/components/{resource_name}/featurecapabilities?api-version=2015-05-01
   : get:
       operationId: ComponentFeatureCapabilities_get
@@ -3116,7 +3116,7 @@ paths:
                 $ref: '#/components/schemas/ApplicationInsightsComponentExportConfiguration'
       x-stackql-resource: export_configurations
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   ? /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/providers/Microsoft.Insights/components/{resource_name}/exportconfiguration?api-version=2015-05-01
   : get:
       operationId: ExportConfigurations_list
@@ -3640,7 +3640,7 @@ paths:
                 $ref: '#/components/schemas/ApplicationInsightsComponentProactiveDetectionConfiguration'
       x-stackql-resource: proactive_detection_configurations
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   ? /subscriptions/{subscription_id}/resourceGroups/{resource_group_name}/providers/Microsoft.Insights/components/{resource_name}/ProactiveDetectionConfigs?api-version=2015-05-01
   : get:
       operationId: ProactiveDetectionConfigurations_list

@@ -114,7 +114,7 @@ paths:
           description: Success
       x-stackql-resource: service_configurations
       x-stackql-method: update_service_configuration
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
   /configurations/policy?api-version=2022-09-01-preview:
     get:
       operationId: PersonalizerClient_get_policy
@@ -135,7 +135,7 @@ paths:
           description: Success
       x-stackql-resource: policies
       x-stackql-method: update_policy
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: PersonalizerClient_reset_policy
       description: Reset Policy. Resets the learning settings of the Personalizer service to default.

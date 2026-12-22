@@ -160,7 +160,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-resource_name"><code>resource_name</code></a>, <a href="#parameter-configuration_id"><code>configuration_id</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Update the ProactiveDetection configuration for this configuration id.</td>
@@ -255,7 +255,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -268,7 +268,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Update the ProactiveDetection configuration for this configuration id.
 
 ```sql
-UPDATE azure.application_insights.proactive_detection_configurations
+REPLACE azure.application_insights.proactive_detection_configurations
 SET 
 name = '{{ name }}',
 enabled = {{ enabled }},

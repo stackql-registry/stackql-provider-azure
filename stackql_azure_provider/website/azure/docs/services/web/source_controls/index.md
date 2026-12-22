@@ -190,7 +190,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update_source_control"><CopyableCode code="update_source_control" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-source_control_type"><code>source_control_type</code></a></td>
     <td></td>
     <td>Updates source control token. Description for Updates source control token.</td>
@@ -270,7 +270,7 @@ FROM azure.web.source_controls
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update_source_control"
@@ -283,7 +283,7 @@ FROM azure.web.source_controls
 Updates source control token. Description for Updates source control token.
 
 ```sql
-UPDATE azure.web.source_controls
+REPLACE azure.web.source_controls
 SET 
 properties = '{{ properties }}',
 kind = '{{ kind }}'

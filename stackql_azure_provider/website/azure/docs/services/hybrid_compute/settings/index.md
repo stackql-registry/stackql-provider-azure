@@ -108,7 +108,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-base_provider"><code>base_provider</code></a>, <a href="#parameter-base_resource_type"><code>base_resource_type</code></a>, <a href="#parameter-base_resource_name"><code>base_resource_name</code></a>, <a href="#parameter-settings_resource_name"><code>settings_resource_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Updates the base Settings of the target resource.</td>
@@ -202,7 +202,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -215,7 +215,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Updates the base Settings of the target resource.
 
 ```sql
-UPDATE azure.hybrid_compute.settings
+REPLACE azure.hybrid_compute.settings
 SET 
 properties = '{{ properties }}'
 WHERE 

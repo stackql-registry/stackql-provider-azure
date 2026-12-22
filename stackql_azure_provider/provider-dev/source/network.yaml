@@ -27715,7 +27715,7 @@ paths:
                 $ref: '#/components/schemas/ApplicationGatewayPrivateEndpointConnection'
       x-stackql-resource: application_gateway_private_endpoint_connections
       x-stackql-method: update
-      x-stackql-verb: UPDATE
+      x-stackql-verb: REPLACE
     delete:
       operationId: ApplicationGatewayPrivateEndpointConnections_begin_delete
       description: Deletes the specified private endpoint connection on application gateway.

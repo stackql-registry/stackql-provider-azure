@@ -180,7 +180,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-private_endpoint_connection_name"><code>private_endpoint_connection_name</code></a>, <a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-resource_name"><code>resource_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a></td>
     <td></td>
     <td>Update the state of specified private endpoint connection.</td>
@@ -286,7 +286,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -299,7 +299,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Update the state of specified private endpoint connection.
 
 ```sql
-UPDATE azure.web_pubsub.web_pub_sub_private_endpoint_connections
+REPLACE azure.web_pubsub.web_pub_sub_private_endpoint_connections
 SET 
 properties = '{{ properties }}'
 WHERE 

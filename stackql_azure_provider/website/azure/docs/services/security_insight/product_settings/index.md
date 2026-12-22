@@ -160,7 +160,7 @@ The following methods are available for this resource:
 </tr>
 <tr>
     <td><a href="#update"><CopyableCode code="update" /></a></td>
-    <td><CopyableCode code="update" /></td>
+    <td><CopyableCode code="replace" /></td>
     <td><a href="#parameter-resource_group_name"><code>resource_group_name</code></a>, <a href="#parameter-workspace_name"><code>workspace_name</code></a>, <a href="#parameter-settings_name"><code>settings_name</code></a>, <a href="#parameter-subscription_id"><code>subscription_id</code></a>, <a href="#parameter-kind"><code>kind</code></a></td>
     <td></td>
     <td>Updates setting.</td>
@@ -262,7 +262,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 </Tabs>
 
 
-## `UPDATE` examples
+## `REPLACE` examples
 
 <Tabs
     defaultValue="update"
@@ -275,7 +275,7 @@ AND subscription_id = '{{ subscription_id }}' -- required
 Updates setting.
 
 ```sql
-UPDATE azure.security_insight.product_settings
+REPLACE azure.security_insight.product_settings
 SET 
 kind = '{{ kind }}',
 etag = '{{ etag }}'
